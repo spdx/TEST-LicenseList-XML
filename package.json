@@ -27,7 +27,7 @@
     },
     "dependencies": {
         "libxml-xsd": "0.5.2",
-        "glob": "14.0.6",
+        "glob": "15.0.14",
         "fs": ""
     },
     "license": "CC0-1.0"
